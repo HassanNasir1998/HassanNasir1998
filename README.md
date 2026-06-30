@@ -22,4 +22,4 @@ AI/ML Engineer & Electrical Engineer based in Turin, Italy. I bridge data-driven
 
 `Python` `C++` `SQL` `TensorFlow/PyTorch` `OpenCV` `scikit-learn` `MATLAB/Simulink` `AutoCAD Electrical` `ETAP`
 
-📫 Reach me: hassannassir1998@gmail.com | [LinkedIn]([your-link](https://www.linkedin.com/in/hassan-nasir-129b7b139/))
+📫 Reach me: hassannassir1998@gmail.com | [LinkedIn]([your-link(https://www.linkedin.com/in/hassan-nasir-129b7b139/)])
