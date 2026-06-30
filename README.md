@@ -1,4 +1,25 @@
-## Hi there 👋
+### Hi, I'm Hassan 👋
 
-<!--
-**HassanNasir1998/HassanNasir1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer & Electrical Engineer based in Turin, Italy. I bridge data-driven machine learning with hands-on industrial automation and electrical systems experience.
+
+🎓 MS in Computer Engineering for Robotics and Smart Industry — University of Verona  
+🎓 BE in Electrical Engineering — NED University
+
+---
+
+**What I work on**
+- 🧠 Deep Learning & Computer Vision — anomaly detection, image classification, generative AI
+- ⚡ Electrical/Automation Engineering — MV/PV systems, AutoCAD Electrical, ETAP, Simulink
+- 🔋 Renewable Energy — MPPT-optimized solar PV systems, converter topology design
+
+**Featured Projects**
+- 🖼️ [Gen AI & Image Inpainting] — Multi-method image editing app combining classical inpainting (PatchMatch, OpenCV Telea) with generative AI (InstructPix2Pix, GLIGEN)
+- 🔍 [Real-Time Anomaly Detection] — MobileNetV2 & PatchCore pipeline on MVTec dataset, optimized for low-latency inference
+- 📧 [Spam Email Classifier] — TF-IDF + ML model comparison (98% accuracy)
+- ☀️ [Buck-Boost Converter MPPT] — Comparative study of non-isolated topologies for solar PV systems
+
+**Tech Stack**
+
+`Python` `C++` `SQL` `TensorFlow/PyTorch` `OpenCV` `scikit-learn` `MATLAB/Simulink` `AutoCAD Electrical` `ETAP`
+
+📫 Reach me: hassannassir1998@gmail.com | [LinkedIn]([your-link](https://www.linkedin.com/in/hassan-nasir-129b7b139/)
