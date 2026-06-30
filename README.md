@@ -12,7 +12,7 @@ AI/ML Engineer & Electrical Engineer based in Turin, Italy. I bridge data-driven
 - ⚡ Electrical/Automation Engineering — MV/PV systems, AutoCAD Electrical, ETAP, Simulink
 - 🔋 Renewable Energy — MPPT-optimized solar PV systems, converter topology design
 
-**Featured Projects**
+**Projects done**
 - 🖼️ [Gen AI & Image Inpainting] — Multi-method image editing app combining classical inpainting (PatchMatch, OpenCV Telea) with generative AI (InstructPix2Pix, GLIGEN)
 - 🔍 [Real-Time Anomaly Detection] — MobileNetV2 & PatchCore pipeline on MVTec dataset, optimized for low-latency inference
 - 📧 [Spam Email Classifier] — TF-IDF + ML model comparison (98% accuracy)
