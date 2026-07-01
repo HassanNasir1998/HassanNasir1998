@@ -5,7 +5,7 @@ AI/ML Engineer & Electrical Engineer based in Turin, Italy. I bridge data-driven
 🎓 MS in Computer Engineering for Robotics and Smart Industry — University of Verona  
 🎓 BE in Electrical Engineering — NED University
 
----
+--
 
 **What I work on**
 - 🧠 Deep Learning & Computer Vision — anomaly detection, image classification, generative AI
