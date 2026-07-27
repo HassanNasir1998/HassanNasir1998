@@ -8,7 +8,7 @@ AI/ML Engineer & Electrical Engineer based in Turin, Italy. I bridge data-driven
 --
 
 **What I work on**
-- 🧠 Deep Learning & Computer Vision — anomaly detection, image classification, generative AI
+- 🧠 Artificial Intelligence/Machine Learning — anomaly detection, image classification, generative AI and Agentic AI
 - ⚡ Electrical/Automation Engineering — MV/PV systems, AutoCAD Electrical, ETAP, Simulink
 - 🔋 Renewable Energy — MPPT-optimized solar PV systems, converter topology design
 
